@@ -10,7 +10,7 @@
         "@nx/docker": "24.1.0",
         "@nx/eslint": "24.0.6",
         "@nx/jest": "24.0.6",
-        "eslint": "^9.39.5",
+        "eslint": "^10.16.0",
         "nx": "24.0.6"
     },
     "dependencies": {},
